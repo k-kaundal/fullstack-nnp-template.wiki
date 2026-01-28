@@ -138,7 +138,7 @@ See [Development Guide](Development-Guide) for complete standards.
 
 - **Issues**: [GitHub Issues](https://github.com/k-kaundal/fullstack-nnp-template/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/k-kaundal/fullstack-nnp-template/discussions)
-- **Email**: support@example.com
+- **Email**: kk@kaundal.vip
 
 ## 📄 License
 
